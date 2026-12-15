@@ -1,0 +1,10 @@
+{
+  "appId": "com.nvlocpl.flbird",
+  "appName": "Flappy Bird",
+  "webDir": "www",
+  "backgroundColor": "#4ec0ca",
+  "android": {
+    "backgroundColor": "#4ec0ca",
+    "allowMixedContent": false
+  }
+}

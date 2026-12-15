@@ -1,0 +1,16 @@
+{
+  "name": "flbird",
+  "version": "1.0.0",
+  "description": "Flappy Bird retro pixel-art với cửa hàng 25 skin, 23 phụ kiện và 22 phong cảnh",
+  "scripts": {
+    "start": "node server.js",
+    "build:web": "node scripts/prepare-web.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
